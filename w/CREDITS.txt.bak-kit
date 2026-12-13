@@ -1,3 +1,0 @@
-Textures: ambientCG.com (CC0 1.0 public domain) - WoodFloor051, Tiles075, PaintedPlaster017, Marble006. Resized and recompressed.
-3D engine: three.js r170 (MIT licence, three.js authors).
-Shower room and bathroom: black feature wall uses the same Marble006 (ambientCG, CC0) texture; the ivory and beige wall tiles are drawn in code (no extra texture files).
