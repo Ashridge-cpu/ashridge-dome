@@ -2,3 +2,5 @@ Textures: ambientCG.com (CC0 1.0 public domain) - WoodFloor051, Tiles075, Painte
 3D engine: three.js r170 (MIT licence, three.js authors).
 Shower room and bathroom: black feature wall uses the same Marble006 (ambientCG, CC0) texture; the ivory and beige wall tiles are drawn in code (no extra texture files).
 Kitchen worktops and splashback: Marble018 (ambientCG, CC0), brightened and resized.
+Lunar surface map: NASA LRO CGI Moon Kit (public domain, NASA/GSFC/ASU), resized to 1024x512.
+Star and constellation catalogue: J2000 Hipparcos / d3-celestial (BSD-3-Clause, Olaf Frohn).
